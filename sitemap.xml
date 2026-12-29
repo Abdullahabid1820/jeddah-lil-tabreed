@@ -1,19 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://jeddahliltabreed.com/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/ar.html" />
-  </url>
-  <url>
-    <loc>https://jeddahliltabreed.com/ar.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/ar.html" />
-  </url>
+  <url><loc>https://jeddahliltabreed.com/</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/"/></url>
+  <url><loc>https://jeddahliltabreed.com/ar.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/"/></url>
+  <url><loc>https://jeddahliltabreed.com/split-ac-repair-jeddah.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/split-ac-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/split-ac-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/split-ac-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/split-ac-repair-jeddah-ar.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/split-ac-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/split-ac-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/split-ac-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/window-ac-repair-jeddah.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/window-ac-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/window-ac-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/window-ac-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/window-ac-repair-jeddah-ar.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/window-ac-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/window-ac-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/window-ac-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/washing-machine-repair-jeddah.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/washing-machine-repair-jeddah-ar.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/washing-machine-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/refrigerator-repair-jeddah.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah.html"/></url>
+  <url><loc>https://jeddahliltabreed.com/refrigerator-repair-jeddah-ar.html</loc><lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeddahliltabreed.com/refrigerator-repair-jeddah.html"/></url>
 </urlset>
